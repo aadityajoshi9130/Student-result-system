@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Users | DYPTC</title>
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/sidebar.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/tables.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/toast.css" />
+  </head>
+  <body>
+    <div class="page-layout">
+      <aside class="sidebar">
+        <div class="logo">DYPTC <span>Admin</span></div>
+        <nav>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="teachers.html">Manage Teachers</a>
+          <a href="students.html">Manage Students</a>
+          <a class="active" href="users.html">View All Users</a>
+        </nav>
+        <a class="logout" id="logoutBtn" href="#">Logout</a>
+      </aside>
+
+      <main class="main-content">
+        <div class="topbar">
+          <h2>All Users</h2>
+          <div class="meta">
+            <span id="adminName"></span>
+            <button class="btn btn-outline" id="topLogout">Logout</button>
+          </div>
+        </div>
+
+        <section class="card">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+            <h3>Users Directory</h3>
+            <input id="userSearch" type="text" placeholder="Search by ID, name, role..." />
+          </div>
+          <div style="margin-top: 12px; overflow-x: auto">
+            <table class="table" id="usersTable">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Name</th>
+                  <th>Role</th>
+                  <th>Email</th>
+                  <th>Info</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/model/User.js"></script>
+    <script src="../js/model/Admin.js"></script>
+    <script src="../js/model/Teacher.js"></script>
+    <script src="../js/model/Student.js"></script>
+    <script src="../js/model/Subject.js"></script>
+    <script src="../js/service/DataStore.js"></script>
+    <script src="../js/service/SessionManager.js"></script>
+    <script src="../js/service/ResultCalculator.js"></script>
+    <script src="../js/utils/toast.js"></script>
+    <script src="../js/utils/guard.js"></script>
+    <script src="../js/utils/dom.js"></script>
+    <script src="../js/utils/format.js"></script>
+    <script src="../js/pages/admin-users.js"></script>
+  </body>
+</html>

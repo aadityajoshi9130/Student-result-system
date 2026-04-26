@@ -1,0 +1,30 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.table th,
+.table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #eef1f5;
+}
+
+.table th {
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+}
+
+.table tbody tr:nth-child(even) {
+  background: #f9fafc;
+}
+
+.table .actions {
+  display: flex;
+  gap: 8px;
+}

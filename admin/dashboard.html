@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard | DYPTC</title>
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/sidebar.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/tables.css" />
+    <link rel="stylesheet" href="../css/toast.css" />
+  </head>
+  <body>
+    <div class="page-layout">
+      <aside class="sidebar">
+        <div class="logo">DYPTC <span>Admin</span></div>
+        <nav>
+          <a class="active" href="dashboard.html">Dashboard</a>
+          <a href="teachers.html">Manage Teachers</a>
+          <a href="students.html">Manage Students</a>
+          <a href="users.html">View All Users</a>
+        </nav>
+        <a class="logout" id="logoutBtn" href="#">Logout</a>
+      </aside>
+
+      <main class="main-content">
+        <div class="topbar">
+          <h2>Admin Panel</h2>
+          <div class="meta">
+            <span id="adminName"></span>
+            <button class="btn btn-outline" id="topLogout">Logout</button>
+          </div>
+        </div>
+
+        <section class="grid grid-4">
+          <div class="card">
+            <div class="card-title">Students</div>
+            <div class="stat-value" id="statStudents">0</div>
+          </div>
+          <div class="card">
+            <div class="card-title">Teachers</div>
+            <div class="stat-value" id="statTeachers">0</div>
+          </div>
+          <div class="card">
+            <div class="card-title">Subjects</div>
+            <div class="stat-value" id="statSubjects">0</div>
+          </div>
+          <div class="card">
+            <div class="card-title">Divisions</div>
+            <div class="stat-value" id="statDivisions">0</div>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top: 24px">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+            <h3>Data Tools</h3>
+            <button class="btn btn-accent" id="resetReseedBtn" type="button">Reset + Reseed Sample Data</button>
+          </div>
+          <p class="text-muted" style="margin-top: 8px">
+            This will clear all non-admin records and load fresh sample subjects, teachers, students, marks, and attendance.
+          </p>
+        </section>
+
+        <section class="card" style="margin-top: 24px">
+          <h3>Recent Activity</h3>
+          <div id="activityList" class="text-muted"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/model/User.js"></script>
+    <script src="../js/model/Admin.js"></script>
+    <script src="../js/model/Teacher.js"></script>
+    <script src="../js/model/Student.js"></script>
+    <script src="../js/model/Subject.js"></script>
+    <script src="../js/service/DataStore.js"></script>
+    <script src="../js/service/SessionManager.js"></script>
+    <script src="../js/service/ResultCalculator.js"></script>
+    <script src="../js/utils/toast.js"></script>
+    <script src="../js/utils/guard.js"></script>
+    <script src="../js/utils/dom.js"></script>
+    <script src="../js/utils/format.js"></script>
+    <script src="../js/pages/admin-dashboard.js"></script>
+  </body>
+</html>

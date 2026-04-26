@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teacher Dashboard | DYPTC</title>
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/sidebar.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/tables.css" />
+    <link rel="stylesheet" href="../css/toast.css" />
+  </head>
+  <body>
+    <div class="page-layout">
+      <aside class="sidebar">
+        <div class="logo">DYPTC <span>Teacher</span></div>
+        <nav>
+          <a class="active" href="dashboard.html">Dashboard</a>
+          <a href="marks.html">Enter Marks</a>
+          <a href="update-marks.html">Update Marks</a>
+          <a href="attendance.html">Mark Attendance</a>
+          <a href="search.html">Search Students</a>
+        </nav>
+        <a class="logout" id="logoutBtn" href="#">Logout</a>
+      </aside>
+
+      <main class="main-content">
+        <div class="topbar">
+          <h2>Teacher Dashboard</h2>
+          <div class="meta">
+            <span id="teacherName"></span>
+            <button class="btn btn-outline" id="topLogout">Logout</button>
+          </div>
+        </div>
+
+        <section class="card">
+          <h3>Assigned To</h3>
+          <p id="assignedInfo" class="text-muted"></p>
+        </section>
+
+        <section class="grid grid-3" style="margin-top: 24px">
+          <div class="card">
+            <div class="card-title">Students in Division</div>
+            <div class="stat-value" id="statStudents">0</div>
+          </div>
+          <div class="card">
+            <div class="card-title">Marks Entered</div>
+            <div class="stat-value" id="statMarks">0</div>
+          </div>
+          <div class="card">
+            <div class="card-title">Attendance Sessions</div>
+            <div class="stat-value" id="statAttendance">0</div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/model/User.js"></script>
+    <script src="../js/model/Admin.js"></script>
+    <script src="../js/model/Teacher.js"></script>
+    <script src="../js/model/Student.js"></script>
+    <script src="../js/model/Subject.js"></script>
+    <script src="../js/service/DataStore.js"></script>
+    <script src="../js/service/SessionManager.js"></script>
+    <script src="../js/service/ResultCalculator.js"></script>
+    <script src="../js/utils/toast.js"></script>
+    <script src="../js/utils/guard.js"></script>
+    <script src="../js/utils/dom.js"></script>
+    <script src="../js/utils/format.js"></script>
+    <script src="../js/pages/teacher-dashboard.js"></script>
+  </body>
+</html>

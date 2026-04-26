@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Students | DYPTC</title>
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/sidebar.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/tables.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/toast.css" />
+  </head>
+  <body>
+    <div class="page-layout">
+      <aside class="sidebar">
+        <div class="logo">DYPTC <span>Admin</span></div>
+        <nav>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="teachers.html">Manage Teachers</a>
+          <a class="active" href="students.html">Manage Students</a>
+          <a href="users.html">View All Users</a>
+        </nav>
+        <a class="logout" id="logoutBtn" href="#">Logout</a>
+      </aside>
+
+      <main class="main-content">
+        <div class="topbar">
+          <h2>Manage Students</h2>
+          <div class="meta">
+            <span id="adminName"></span>
+            <button class="btn btn-outline" id="topLogout">Logout</button>
+          </div>
+        </div>
+
+        <section class="card">
+          <h3>Student Details</h3>
+          <form id="studentForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="studentId">Student ID</label>
+                <input id="studentId" type="text" readonly />
+              </div>
+              <div class="form-group">
+                <label for="studentName">Name</label>
+                <input id="studentName" type="text" required />
+              </div>
+              <div class="form-group">
+                <label for="studentEmail">Email</label>
+                <input id="studentEmail" type="email" required />
+              </div>
+              <div class="form-group">
+                <label for="studentDivision">Division</label>
+                <select id="studentDivision" required>
+                  <option value="A">A</option>
+                  <option value="B">B</option>
+                  <option value="C">C</option>
+                </select>
+              </div>
+            </div>
+            <div style="display: flex; gap: 12px; align-items: center">
+              <button class="btn btn-primary" type="submit" id="saveStudentBtn">Add Student</button>
+              <button class="btn btn-outline" type="button" id="resetStudentBtn">Reset</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="card" style="margin-top: 24px">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+            <h3>Students List</h3>
+            <div style="display: flex; gap: 12px; align-items: center">
+              <select id="divisionFilter">
+                <option value="all">All Divisions</option>
+                <option value="A">Division A</option>
+                <option value="B">Division B</option>
+                <option value="C">Division C</option>
+              </select>
+              <input id="studentSearch" type="text" placeholder="Search by ID, name..." />
+            </div>
+          </div>
+          <div style="margin-top: 12px; overflow-x: auto">
+            <table class="table" id="studentsTable">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Division</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="../js/model/User.js"></script>
+    <script src="../js/model/Admin.js"></script>
+    <script src="../js/model/Teacher.js"></script>
+    <script src="../js/model/Student.js"></script>
+    <script src="../js/model/Subject.js"></script>
+    <script src="../js/service/DataStore.js"></script>
+    <script src="../js/service/SessionManager.js"></script>
+    <script src="../js/service/ResultCalculator.js"></script>
+    <script src="../js/utils/toast.js"></script>
+    <script src="../js/utils/guard.js"></script>
+    <script src="../js/utils/dom.js"></script>
+    <script src="../js/utils/format.js"></script>
+    <script src="../js/pages/admin-students.js"></script>
+  </body>
+</html>

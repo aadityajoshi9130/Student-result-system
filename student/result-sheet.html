@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Result Sheet | DYPTC</title>
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/cards.css" />
+    <link rel="stylesheet" href="../css/tables.css" />
+    <link rel="stylesheet" href="../css/print.css" />
+  </head>
+  <body>
+    <div class="main-content">
+      <section class="card">
+        <div style="text-align: center">
+          <h2>Dr. D. Y. Patil Technical Campus</h2>
+          <p>
+            Dr. D. Y. Patil Technical Campus, Sr.No.32/1/A/7, Near Talegaon Railway Station, A/P
+            Varale, Talegaon Dhabhade, Pune - 410507, Maharashtra - India
+          </p>
+          <h3>SEMESTER EXAMINATION RESULT SHEET</h3>
+        </div>
+
+        <div class="grid grid-2" style="margin-top: 20px">
+          <div>
+            <p><strong>Name:</strong> <span id="studentName"></span></p>
+            <p><strong>ID:</strong> <span id="studentId"></span></p>
+            <p><strong>Division:</strong> <span id="studentDivision"></span></p>
+          </div>
+          <div>
+            <p><strong>Semester:</strong> Even Semester 2025</p>
+            <p><strong>Date:</strong> <span id="resultDate"></span></p>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 24px">Marks</h3>
+        <div style="overflow-x: auto">
+          <table class="table" id="resultMarksTable">
+            <thead>
+              <tr>
+                <th>Code</th>
+                <th>Subject</th>
+                <th>Internal</th>
+                <th>End Sem</th>
+                <th>Total</th>
+                <th>Grade</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div class="grid grid-2" style="margin-top: 20px">
+          <div>
+            <p><strong>Total Marks:</strong> <span id="overallTotal"></span></p>
+            <p><strong>Percentage:</strong> <span id="overallPercentage"></span></p>
+          </div>
+          <div>
+            <p><strong>Grade:</strong> <span id="overallGrade"></span></p>
+            <p><strong>Status:</strong> <span id="overallStatus"></span></p>
+          </div>
+        </div>
+
+        <h3 style="margin-top: 24px">Attendance</h3>
+        <div style="overflow-x: auto">
+          <table class="table" id="resultAttendanceTable">
+            <thead>
+              <tr>
+                <th>Subject</th>
+                <th>Held</th>
+                <th>Attended</th>
+                <th>%</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div class="grid grid-2" style="margin-top: 20px">
+          <p>Computer-generated statement. No signature required.</p>
+          <p style="text-align: right">Controller of Examinations</p>
+        </div>
+      </section>
+
+      <div class="no-print" style="margin-top: 16px">
+        <button class="btn btn-primary" id="printBtn">Print</button>
+      </div>
+    </div>
+
+    <script src="../js/model/User.js"></script>
+    <script src="../js/model/Admin.js"></script>
+    <script src="../js/model/Teacher.js"></script>
+    <script src="../js/model/Student.js"></script>
+    <script src="../js/model/Subject.js"></script>
+    <script src="../js/service/DataStore.js"></script>
+    <script src="../js/service/SessionManager.js"></script>
+    <script src="../js/service/ResultCalculator.js"></script>
+    <script src="../js/utils/toast.js"></script>
+    <script src="../js/utils/guard.js"></script>
+    <script src="../js/utils/dom.js"></script>
+    <script src="../js/utils/format.js"></script>
+    <script src="../js/pages/student-result-sheet.js"></script>
+  </body>
+</html>

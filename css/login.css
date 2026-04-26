@@ -1,0 +1,60 @@
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, rgba(27, 42, 74, 0.95), rgba(46, 134, 193, 0.95));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-card {
+  width: min(420px, 92%);
+  background: #fff;
+  padding: 28px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.login-logo {
+  width: 92px;
+  height: 92px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 12px;
+}
+
+.login-card h2 {
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+.login-card .subtitle {
+  color: var(--muted);
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.password-toggle {
+  position: relative;
+}
+
+.toggle-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--secondary);
+}
+
+.first-login-fields {
+  margin-top: 8px;
+}
+
+.login-footer {
+  margin-top: 12px;
+  text-align: center;
+}
